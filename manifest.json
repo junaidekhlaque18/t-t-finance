@@ -1,0 +1,10 @@
+{
+  "name": "Twist & Turn Finance Manager",
+  "short_name": "T&T Finance",
+  "description": "Financial management for Twist & Turn competitions",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "icons": [{"src":"assets/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

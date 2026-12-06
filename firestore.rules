@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Replace with server-verified custom claims or approved device identities.
+    // These rules intentionally deny browser access until authentication is configured.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
